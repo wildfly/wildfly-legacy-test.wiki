@@ -1,5 +1,5 @@
-| Subsystem | 7.0.0.GA - *4.1.0* | 11.0.0.Beta1-SNAPSHOT - *5.0.0* |
-| --- | --- | --- | 
+| Subsystem | 7.0.0.GA - *4.1.0* | 11.0.0.Beta1-SNAPSHOT - *5.0.0* | Comments |
+| --- | --- | --- | --- | 
 | **batch-jberet** | 1.0.0 | 2.0.0 | 
 | bean-validation | 1.0.0 | 1.0.0 | 
 | **datasources** | 4.0.0 | 5.0.0 | 
@@ -12,7 +12,7 @@
 | **jaxrs** | 1.0.0 | 2.0.0 | 
 | **jca** | 4.0.0 | 5.0.0 | 
 | jdr | 1.2.0 | 1.2.0 | 
-| **jgroups** | 4.0.0 | 4.1.0 | 
+| **jgroups** | 4.0.0 | 4.1.0 | 4.1.0 was introduced in WF 10.1 | 
 | jmx | 1.2.0 | 1.2.0 | 
 | jpa | 1.2.0 | 1.2.0 | 
 | jsf | 1.0.0 | 1.0.0 | 
@@ -21,7 +21,7 @@
 | **mail** | 2.0.0 | 3.0.0 | 
 | **messaging-activemq** | 1.0.0 | 2.0.0 | 
 | **modcluster** | 4.0.0 | 5.0.0 | 
-| **naming** | 2.0.0 | 2.1.0 | 
+| **naming** | 2.0.0 | 2.1.0 | 2.1.0 was introduced in WF 10.1 |
 | pojo | 1.0.0 | 1.0.0 | 
 | **remoting** | 3.0.0 | 4.0.0 | 
 | request-controller | 1.1.0 | 1.1.0 | 
