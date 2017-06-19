@@ -1,6 +1,6 @@
 | Subsystem | 7.0.0.GA - *4.1.0* | 11.0.0.Beta1-SNAPSHOT - *5.0.0* | Transformers | Comments |
 | --- | --- | --- | --- | --- | 
-| **batch-jberet** | 1.0.0 | 2.0.0 | 
+| **batch-jberet** | 1.0.0 | 2.0.0 | done | 
 | bean-validation | 1.0.0 | 1.0.0 | 
 | **datasources** | 4.0.0 | 5.0.0 | 
 | deployment-scanner | 2.0.0 | 2.0.0 | 
@@ -19,7 +19,7 @@
 | jsr77 | 1.0.0 | 1.0.0 | 
 | logging | 3.0.0 | 3.0.0 | 
 | **mail** | 2.0.0 | 3.0.0 | done | 
-| **messaging-activemq** | 1.0.0 | 2.0.0 | 
+| **messaging-activemq** | 1.0.0 | 2.0.0 | done |  
 | **modcluster** | 4.0.0 | 5.0.0 | done |
 | **naming** | 2.0.0 | 2.1.0 | | 2.1.0 was introduced in WF 10.1 |
 | pojo | 1.0.0 | 1.0.0 | |
