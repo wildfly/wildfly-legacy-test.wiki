@@ -9,7 +9,7 @@
 | **iiop-openjdk** | 1.0.0 | 2.0.0 | https://github.com/wildfly/wildfly/pull/10212 | 
 | **infinispan** | 4.0.0 | 5.0.0 | done | 
 | **io** | 2.0.0 | 3.0.0 | done | | 
-| **jaxrs** | 1.0.0 | 2.0.0 | 
+| **jaxrs** | 1.0.0 | 2.0.0 | changes only in deployment model | 
 | **jca** | 4.0.0 | 5.0.0 | 
 | jdr | 1.2.0 | 1.2.0 | 
 | **jgroups** | 4.0.0 | 4.1.0 | done | 4.1.0 was introduced in WF 10.1 | 
