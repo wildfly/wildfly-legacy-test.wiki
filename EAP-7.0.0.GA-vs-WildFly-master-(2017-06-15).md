@@ -21,7 +21,7 @@
 | **mail** | 2.0.0 | 3.0.0 | done | 
 | **messaging-activemq** | 1.0.0 | 2.0.0 | done |  
 | **modcluster** | 4.0.0 | 5.0.0 | done |
-| **naming** | 2.0.0 | 2.1.0 | | 2.1.0 was introduced in WF 10.1 |
+| **naming** | 2.0.0 | 2.1.0 | https://github.com/wildfly/wildfly/pull/10212 | 2.1.0 was introduced in WF 10.1 |
 | pojo | 1.0.0 | 1.0.0 | |
 | **remoting** | 3.0.0 | 4.0.0 | done, needs another review |  
 | request-controller | 1.1.0 | 1.1.0 | 
