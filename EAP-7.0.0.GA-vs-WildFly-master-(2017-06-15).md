@@ -33,4 +33,4 @@
 | **transactions** | 3.0.0 | 4.0.0 | 
 | **undertow** | 3.1.0 | 4.0.0 | done |
 | **webservices** | 2.0.0 | 3.0.0 | 
-| **weld** | 3.0.0 | 4.0.0 | 
+| **weld** | 3.0.0 | 4.0.0 | https://github.com/wildfly/wildfly/pull/10212 |
