@@ -2,7 +2,7 @@
 | --- | --- | --- | --- | --- | 
 | **batch-jberet** | 1.0.0 | 2.0.0 | done | 
 | bean-validation | 1.0.0 | 1.0.0 | 
-| **datasources** | 4.0.0 | 5.0.0 | done | 
+| **datasources** | 4.0.0 | 5.0.0 |  
 | deployment-scanner | 2.0.0 | 2.0.0 | 
 | ee | 4.0.0 | 4.0.0 | 
 | **ejb3** | 4.0.0 | 5.0.0 | 
