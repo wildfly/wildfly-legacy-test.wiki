@@ -6,7 +6,7 @@
 | deployment-scanner | 2.0.0 | 2.0.0 | 
 | ee | 4.0.0 | 4.0.0 | 
 | **ejb3** | 4.0.0 | 5.0.0 | 
-| **iiop-openjdk** | 1.0.0 | 2.0.0 | https://github.com/wildfly/wildfly/pull/10212 | 
+| **iiop-openjdk** | 1.0.0 | 2.0.0 | done | 
 | **infinispan** | 4.0.0 | 5.0.0 | done | 
 | **io** | 2.0.0 | 3.0.0 | done | | 
 | **jaxrs** | 1.0.0 | 2.0.0 | changes only in deployment model | 
@@ -21,7 +21,7 @@
 | **mail** | 2.0.0 | 3.0.0 | done | 
 | **messaging-activemq** | 1.0.0 | 2.0.0 | done |  
 | **modcluster** | 4.0.0 | 5.0.0 | done |
-| **naming** | 2.0.0 | 2.1.0 | https://github.com/wildfly/wildfly/pull/10212 | 2.1.0 was introduced in WF 10.1 |
+| **naming** | 2.0.0 | 2.1.0 | done | 2.1.0 was introduced in WF 10.1 |
 | pojo | 1.0.0 | 1.0.0 | |
 | **remoting** | 3.0.0 | 4.0.0 | done, needs another review |  
 | request-controller | 1.1.0 | 1.1.0 | 
@@ -33,4 +33,4 @@
 | **transactions** | 3.0.0 | 4.0.0 | 
 | **undertow** | 3.1.0 | 4.0.0 | done |
 | **webservices** | 2.0.0 | 3.0.0 | 
-| **weld** | 3.0.0 | 4.0.0 | https://github.com/wildfly/wildfly/pull/10212 |
+| **weld** | 3.0.0 | 4.0.0 | done |
