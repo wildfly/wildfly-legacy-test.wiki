@@ -5,7 +5,7 @@
 | **datasources** | 4.0.0 | 5.0.0 | done | needs refactoring using chained builder |
 | deployment-scanner | 2.0.0 | 2.0.0 | 
 | ee | 4.0.0 | 4.0.0 | 
-| **ejb3** | 4.0.0 | 5.0.0 | 
+| **ejb3** | 4.0.0 | 5.0.0 | in progress |
 | **iiop-openjdk** | 1.0.0 | 2.0.0 | done | 
 | **infinispan** | 4.0.0 | 5.0.0 | done | 
 | **io** | 2.0.0 | 3.0.0 | done | | 
@@ -32,5 +32,5 @@
 | **singleton** | 1.0.0 | 2.0.0 | done |
 | **transactions** | 3.0.0 | 4.0.0 | done |
 | **undertow** | 3.1.0 | 4.0.0 | done |
-| **webservices** | 2.0.0 | 3.0.0 | in progress |
+| **webservices** | 2.0.0 | 3.0.0 | done |
 | **weld** | 3.0.0 | 4.0.0 | done |
