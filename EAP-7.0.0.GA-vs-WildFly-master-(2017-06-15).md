@@ -32,5 +32,5 @@
 | **singleton** | 1.0.0 | 2.0.0 | done |
 | **transactions** | 3.0.0 | 4.0.0 | done |
 | **undertow** | 3.1.0 | 4.0.0 | done |
-| **webservices** | 2.0.0 | 3.0.0 | 
+| **webservices** | 2.0.0 | 3.0.0 | in progress |
 | **weld** | 3.0.0 | 4.0.0 | done |
