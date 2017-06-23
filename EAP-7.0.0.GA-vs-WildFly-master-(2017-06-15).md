@@ -30,7 +30,7 @@
 | **security** | 1.3.0 | 3.0.0 | 
 | **security-manager** | 2.0.0 | 3.0.0 | 
 | **singleton** | 1.0.0 | 2.0.0 | 
-| **transactions** | 3.0.0 | 4.0.0 | 
+| **transactions** | 3.0.0 | 4.0.0 | in progress |
 | **undertow** | 3.1.0 | 4.0.0 | done |
 | **webservices** | 2.0.0 | 3.0.0 | 
 | **weld** | 3.0.0 | 4.0.0 | done |
