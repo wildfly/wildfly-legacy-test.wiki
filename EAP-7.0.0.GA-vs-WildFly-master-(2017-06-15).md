@@ -17,7 +17,7 @@
 | jpa | 1.2.0 | 1.2.0 | 
 | jsf | 1.0.0 | 1.0.0 | 
 | jsr77 | 1.0.0 | 1.0.0 | 
-| logging | 3.0.0 | 3.0.0 | 
+| logging | 3.0.0 | 3.0.0 | | https://issues.jboss.org/browse/WFCORE-2999 |
 | **mail** | 2.0.0 | 3.0.0 | done | 
 | **messaging-activemq** | 1.0.0 | 2.0.0 | done |  
 | **modcluster** | 4.0.0 | 5.0.0 | done |
