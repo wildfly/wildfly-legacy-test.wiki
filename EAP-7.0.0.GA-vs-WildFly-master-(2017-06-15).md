@@ -27,7 +27,7 @@
 | request-controller | 1.1.0 | 1.1.0 | 
 | **resource-adapters** | 4.0.0 | 5.0.0 | done | needs refactoring using chained builder |
 | sar | 1.0.0 | 1.0.0 | 
-| **security** | 1.3.0 | 3.0.0 | 
+| **security** | 1.3.0 | 3.0.0 | dome |
 | **security-manager** | 2.0.0 | 3.0.0 | 
 | **singleton** | 1.0.0 | 2.0.0 | done |
 | **transactions** | 3.0.0 | 4.0.0 | done |
