@@ -2,7 +2,7 @@
 | --- | --- | --- | --- | --- | 
 | **batch-jberet** | 1.0.0 | 2.0.0 | done | 
 | bean-validation | 1.0.0 | 1.0.0 | 
-| **datasources** | 4.0.0 | 5.0.0 | done | needs refactoring using chained builder |
+| **datasources** | 4.0.0 | 5.0.0 | done 
 | deployment-scanner | 2.0.0 | 2.0.0 | 
 | ee | 4.0.0 | 4.0.0 | 
 | **ejb3** | 4.0.0 | 5.0.0 | done |
@@ -10,7 +10,7 @@
 | **infinispan** | 4.0.0 | 5.0.0 | done | 
 | **io** | 2.0.0 | 3.0.0 | done | | 
 | **jaxrs** | 1.0.0 | 2.0.0 | changes only in deployment model | 
-| **jca** | 4.0.0 | 5.0.0 | done | needs refactoring using chained builder |
+| **jca** | 4.0.0 | 5.0.0 | done |
 | jdr | 1.2.0 | 1.2.0 | 
 | **jgroups** | 4.0.0 | 4.1.0 | done | 4.1.0 was introduced in WF 10.1 | 
 | jmx | 1.2.0 | 1.2.0 | 
@@ -25,7 +25,7 @@
 | pojo | 1.0.0 | 1.0.0 | |
 | **remoting** | 3.0.0 | 4.0.0 | https://github.com/wildfly/wildfly-core/pull/2577 |  
 | request-controller | 1.1.0 | 1.1.0 | 
-| **resource-adapters** | 4.0.0 | 5.0.0 | done | needs refactoring using chained builder |
+| **resource-adapters** | 4.0.0 | 5.0.0 | done |
 | sar | 1.0.0 | 1.0.0 | 
 | **security** | 1.3.0 | 3.0.0 |  |
 | **security-manager** | 2.0.0 | 3.0.0 | done |
