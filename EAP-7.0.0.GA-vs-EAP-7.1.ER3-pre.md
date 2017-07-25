@@ -1,36 +1,36 @@
-| Subsystem | 7.0.0.GA - *4.1.0* | 7.1.0.GA - *5.0.0* |
-| --- | --- | --- | 
-| **batch-jberet** | 1.0.0 | 2.0.0 | 
+| Subsystem | 7.0.0.GA - *4.1.0* | 7.1.0.GA - *5.0.0* | Transformers | Comments |
+| --- | --- | --- | --- | --- | 
+| **batch-jberet** | 1.0.0 | 2.0.0 |  done |  
 | bean-validation | 1.0.0 | 1.0.0 | 
-| **datasources** | 4.0.0 | 5.0.0 | 
+| **datasources** | 4.0.0 | 5.0.0 | done |  
 | deployment-scanner | 2.0.0 | 2.0.0 | 
 | ee | 4.0.0 | 4.0.0 | 
-| **ejb3** | 4.0.0 | 5.0.0 | 
-| **iiop-openjdk** | 1.0.0 | 2.0.0 | 
-| **infinispan** | 4.0.0 | 5.0.0 | 
-| **io** | 2.0.0 | 3.0.0 | 
-| **jaxrs** | 1.0.0 | 2.0.0 | 
-| **jca** | 4.0.0 | 5.0.0 | 
-| **jdr** | 1.2.0 | 1.3.0 | 
-| **jgroups** | 4.0.0 | 5.0.0 | 
+| **ejb3** | 4.0.0 | 5.0.0 | done |  
+| **iiop-openjdk** | 1.0.0 | 2.0.0 | done |  
+| **infinispan** | 4.0.0 | 5.0.0 | done |  
+| **io** | 2.0.0 | 3.0.0 | done |  
+| **jaxrs** | 1.0.0 | 2.0.0 | changes only in deployment model | 
+| **jca** | 4.0.0 | 5.0.0 | done |
+| **jdr** | 1.2.0 | 1.3.0 | **not done** | introduced in ER2
+| **jgroups** | 4.0.0 | 5.0.0 | done | 4.1.0 was introduced in WF 10.1 | 
 | jmx | 1.2.0 | 1.2.0 | 
 | jpa | 1.2.0 | 1.2.0 | 
 | jsf | 1.0.0 | 1.0.0 | 
 | jsr77 | 1.0.0 | 1.0.0 | 
-| **logging** | 3.0.0 | 4.0.0 | 
-| **mail** | 2.0.0 | 3.0.0 | 
-| **messaging-activemq** | 1.0.0 | 2.0.0 | 
-| **modcluster** | 4.0.0 | 5.0.0 | 
-| **naming** | 2.0.0 | 2.1.0 | 
+| **logging** | 3.0.0 | 4.0.0 | done |  
+| **mail** | 2.0.0 | 3.0.0 | done |  
+| **messaging-activemq** | 1.0.0 | 2.0.0 | done |  
+| **modcluster** | 4.0.0 | 5.0.0 | done |  
+| **naming** | 2.0.0 | 2.1.0 | done | 2.1.0 was introduced in WF 10.1 |
 | pojo | 1.0.0 | 1.0.0 | 
-| **remoting** | 3.0.0 | 4.0.0 | 
+| **remoting** | 3.0.0 | 4.0.0 | done |
 | request-controller | 1.1.0 | 1.1.0 | 
-| **resource-adapters** | 4.0.0 | 5.0.0 | 
+| **resource-adapters** | 4.0.0 | 5.0.0 | done |
 | sar | 1.0.0 | 1.0.0 | 
-| **security** | 1.3.0 | 2.0.0 | 
-| **security-manager** | 2.0.0 | 3.0.0 | 
-| **singleton** | 1.0.0 | 2.0.0 | 
-| **transactions** | 3.0.0 | 4.0.0 | 
-| **undertow** | 3.1.0 | 4.0.0 | 
-| **webservices** | 2.0.0 | 3.0.0 | 
-| **weld** | 3.0.0 | 4.0.0 | 
+| **security** | 1.3.0 | 2.0.0 | https://github.com/wildfly/wildfly/pull/10334 |
+| **security-manager** | 2.0.0 | 3.0.0 | done |
+| **singleton** | 1.0.0 | 2.0.0 | done |
+| **transactions** | 3.0.0 | 4.0.0 | done |
+| **undertow** | 3.1.0 | 4.0.0 | done |
+| **webservices** | 2.0.0 | 3.0.0 | done |
+| **weld** | 3.0.0 | 4.0.0 | done |
