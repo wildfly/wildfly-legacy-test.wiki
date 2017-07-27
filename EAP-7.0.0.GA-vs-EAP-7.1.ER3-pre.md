@@ -11,7 +11,7 @@
 | **io** | 2.0.0 | 3.0.0 | done |  
 | **jaxrs** | 1.0.0 | 2.0.0 | changes only in deployment model | 
 | **jca** | 4.0.0 | 5.0.0 | done |
-| **jdr** | 1.2.0 | 1.3.0 | **not done** | introduced in ER2
+| **jdr** | 1.2.0 | 2.0.0 | done | 
 | **jgroups** | 4.0.0 | 5.0.0 | done | 4.1.0 was introduced in WF 10.1 | 
 | jmx | 1.2.0 | 1.2.0 | 
 | jpa | 1.2.0 | 1.2.0 | 
@@ -27,7 +27,7 @@
 | request-controller | 1.1.0 | 1.1.0 | 
 | **resource-adapters** | 4.0.0 | 5.0.0 | done |
 | sar | 1.0.0 | 1.0.0 | 
-| **security** | 1.3.0 | 2.0.0 | https://github.com/wildfly/wildfly/pull/10334 |
+| **security** | 1.3.0 | 2.0.0 | done |
 | **security-manager** | 2.0.0 | 3.0.0 | done |
 | **singleton** | 1.0.0 | 2.0.0 | done |
 | **transactions** | 3.0.0 | 4.0.0 | done |
